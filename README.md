@@ -28,6 +28,6 @@ A first-semester Computer Science student, starting from zero and building one s
 Coming soon. This space will grow as I learn. 🌱
 
 ## 📬 Let's Connect
-Email: [fatimariazs2007@gmail.com](mailto:fatimariaz2007@gmail.com)
+Email: [fatimariaz2007@gmail.com](mailto:fatimariaz2007@gmail.com)
 
 ⭐ Follow my journey. I'll be updating this as I grow!
